@@ -1,0 +1,17 @@
+fault_description,fault_category,repair_cost_inr
+phone screen is cracked and touch is not working,Screen damage,3500
+mobile display has lines and black patches,Screen damage,4200
+laptop display is flickering,Screen damage,4800
+phone battery drains very quickly,Battery issue,1800
+laptop battery does not hold charge,Battery issue,3200
+mobile switches off even when battery is charged,Battery issue,2100
+laptop becomes hot and shuts down,Overheating,2200
+computer fan is noisy and laptop gets very hot,Overheating,2600
+phone heats up while charging,Overheating,1600
+phone is not charging when cable is connected,Charging issue,1200
+laptop charging port is loose,Charging issue,2400
+mobile charging is intermittent,Charging issue,1400
+laptop keyboard keys are not responding,Keyboard issue,2500
+some laptop keys stopped working,Keyboard issue,2300
+phone camera is blurry and not focusing,Camera issue,1900
+mobile camera app shows a black screen,Camera issue,2100
